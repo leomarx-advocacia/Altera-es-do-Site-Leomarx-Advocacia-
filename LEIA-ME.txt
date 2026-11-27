@@ -1,6 +1,0 @@
-PUBLICAR GRATUITAMENTE NA NETLIFY
-1. Acesse https://app.netlify.com/drop e entre (ou crie conta grátis).
-2. Descompacte o ZIP e ARRASTE a pasta "leomarx-gomes" para a área indicada.
-3. Em segundos o site recebe um endereço .netlify.app. Em "Site configuration" você pode renomear o endereço.
-
-SUA FOTO: salve um retrato como img/leomarx.jpg (vertical, 4:5, ~1200x1500 px, leve) e publique de novo. Sem a foto, aparece o monograma LG.
